@@ -465,6 +465,272 @@
     scroll-margin-top: 235px;
   }
 }
+
+/* AJUSTES RESPONSIVOS COMPLEMENTARES — conteúdo original preservado */
+#atendimento-imediato {
+  max-width: 100%;
+  overflow-x: clip;
+}
+
+#atendimento-imediato img,
+#atendimento-imediato iframe,
+#atendimento-imediato video {
+  max-width: 100%;
+}
+
+#atendimento-imediato .container {
+  width: min(1180px, calc(100% - 48px));
+}
+
+#atendimento-imediato .hero-grid,
+#atendimento-imediato .titulo-secao,
+#atendimento-imediato .chamada-grid,
+#atendimento-imediato .rodape-grid,
+#atendimento-imediato .servicos,
+#atendimento-imediato .etapas {
+  min-width: 0;
+}
+
+#atendimento-imediato .hero-grid {
+  grid-template-columns: minmax(0, 1.1fr) minmax(320px, .9fr);
+}
+
+#atendimento-imediato .titulo-secao {
+  grid-template-columns: minmax(0, 1fr) minmax(0, .8fr);
+}
+
+#atendimento-imediato .servicos {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+#atendimento-imediato .servico,
+#atendimento-imediato .painel,
+#atendimento-imediato .etapa {
+  min-width: 0;
+}
+
+#atendimento-imediato .servico h3,
+#atendimento-imediato .rodape h3,
+#atendimento-imediato .chamada h2 {
+  overflow-wrap: anywhere;
+}
+
+#atendimento-imediato .botao {
+  max-width: 100%;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
+#atendimento-imediato .menu {
+  row-gap: 10px;
+  column-gap: clamp(12px, 2vw, 24px);
+}
+
+@media (max-width: 1100px) {
+  #atendimento-imediato .container {
+    width: min(100% - 40px, 900px);
+  }
+
+  #atendimento-imediato .hero-grid {
+    grid-template-columns: minmax(0, 1fr) minmax(280px, .85fr);
+    gap: 32px;
+  }
+
+  #atendimento-imediato .servicos {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  #atendimento-imediato .servico {
+    min-height: 340px;
+  }
+}
+
+@media (max-width: 760px) {
+  #atendimento-imediato .container {
+    width: calc(100% - 32px);
+  }
+
+  #atendimento-imediato .header {
+    position: relative;
+  }
+
+  #atendimento-imediato .nav-superior {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 14px;
+  }
+
+  #atendimento-imediato .logo {
+    justify-content: center;
+  }
+
+  #atendimento-imediato .botao-topo {
+    width: 100%;
+  }
+
+  #atendimento-imediato .menu {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+  }
+
+  #atendimento-imediato .menu a {
+    min-width: 0;
+    white-space: normal;
+    text-align: center;
+    padding: 10px 7px;
+    line-height: 1.35;
+  }
+
+  #atendimento-imediato .hero-grid,
+  #atendimento-imediato .titulo-secao,
+  #atendimento-imediato .chamada-grid,
+  #atendimento-imediato .rodape-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  #atendimento-imediato .hero {
+    padding: 56px 0;
+  }
+
+  #atendimento-imediato .hero-grid {
+    gap: 30px;
+  }
+
+  #atendimento-imediato .hero p {
+    font-size: 16px;
+  }
+
+  #atendimento-imediato .painel {
+    padding: clamp(20px, 5vw, 28px);
+  }
+
+  #atendimento-imediato .secao {
+    padding: 58px 0;
+  }
+
+  #atendimento-imediato .titulo-secao {
+    gap: 12px;
+    margin-bottom: 28px;
+  }
+
+  #atendimento-imediato .chamada {
+    padding: 48px 0;
+  }
+
+  #atendimento-imediato .chamada-grid {
+    gap: 20px;
+  }
+
+  #atendimento-imediato .chamada-grid > .botao {
+    width: 100%;
+  }
+
+  #atendimento-imediato .rodape-grid {
+    gap: 28px;
+  }
+
+  #atendimento-imediato [id] {
+    scroll-margin-top: 20px;
+  }
+}
+
+@media (max-width: 520px) {
+  #atendimento-imediato .container {
+    width: calc(100% - 28px);
+  }
+
+  #atendimento-imediato .logo-icon {
+    width: 46px;
+    height: 46px;
+    font-size: 20px;
+  }
+
+  #atendimento-imediato .logo strong {
+    font-size: 18px;
+  }
+
+  #atendimento-imediato .logo small {
+    font-size: 9px;
+    letter-spacing: 1.5px;
+  }
+
+  #atendimento-imediato h1 {
+    font-size: clamp(34px, 10vw, 48px);
+    letter-spacing: -1px;
+  }
+
+  #atendimento-imediato .painel h2 {
+    font-size: 26px;
+  }
+
+  #atendimento-imediato .servicos,
+  #atendimento-imediato .etapas {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  #atendimento-imediato .servico {
+    min-height: 0;
+    padding: 22px;
+  }
+
+  #atendimento-imediato .servico .botao,
+  #atendimento-imediato .acoes .botao {
+    width: 100%;
+  }
+
+  #atendimento-imediato .acoes {
+    flex-direction: column;
+  }
+
+  #atendimento-imediato .titulo-secao h2 {
+    font-size: clamp(29px, 8vw, 38px);
+  }
+
+  #atendimento-imediato .rodape {
+    padding: 40px 0 28px;
+  }
+
+  #atendimento-imediato .rodape h3 {
+    font-size: 18px;
+  }
+
+  #atendimento-imediato .legal {
+    overflow-wrap: anywhere;
+  }
+}
+
+@media (max-width: 360px) {
+  #atendimento-imediato .container {
+    width: calc(100% - 22px);
+  }
+
+  #atendimento-imediato .menu {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  #atendimento-imediato .atalho {
+    align-items: flex-start;
+    font-size: 13px;
+  }
+
+  #atendimento-imediato .servico {
+    padding: 18px;
+  }
+}
+
+@media (min-width: 1500px) {
+  #atendimento-imediato .container {
+    width: min(1280px, calc(100% - 96px));
+  }
+
+  #atendimento-imediato .hero,
+  #atendimento-imediato .secao {
+    padding-top: clamp(85px, 6vw, 110px);
+    padding-bottom: clamp(85px, 6vw, 110px);
+  }
+}
+
 </style>
 
 <div id="atendimento-imediato">
