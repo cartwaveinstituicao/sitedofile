@@ -1,1 +1,894 @@
-<h1>texte teste tecte</h1>
+<style>
+#atendimento-imediato,
+#atendimento-imediato * {
+  box-sizing: border-box;
+}
+
+#atendimento-imediato {
+  --azul: #243782;
+  --azul-claro: #6678dc;
+  --marinho: #08152f;
+  --texto: #18213a;
+  --cinza: #667085;
+  --linha: #dfe4ef;
+  --fundo: #f5f7fb;
+  font-family: Arial, Helvetica, sans-serif;
+  color: var(--texto);
+  background: var(--fundo);
+  line-height: 1.6;
+  width: 100%;
+  overflow: visible;
+}
+
+#atendimento-imediato a {
+  text-decoration: none;
+  color: inherit;
+}
+
+#atendimento-imediato .container {
+  width: min(1180px, 94%);
+  margin: auto;
+}
+
+/* CABEÇALHO FLUTUANTE */
+#atendimento-imediato .header {
+  position: sticky;
+  top: 0;
+  z-index: 9999;
+  background: #fff;
+  border-bottom: 3px solid var(--azul);
+  box-shadow: 0 5px 18px rgba(8,21,47,.12);
+}
+
+#atendimento-imediato .navbar {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 13px 0 10px;
+}
+
+#atendimento-imediato .nav-superior {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+#atendimento-imediato .logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+}
+
+#atendimento-imediato .logo-icon {
+  width: 52px;
+  height: 52px;
+  flex-shrink: 0;
+  background: var(--azul);
+  color: #fff;
+  display: grid;
+  place-items: center;
+  font-weight: 900;
+  font-size: 22px;
+}
+
+#atendimento-imediato .logo small {
+  display: block;
+  color: #7b858d;
+  font-size: 10px;
+  letter-spacing: 2px;
+  font-weight: bold;
+}
+
+#atendimento-imediato .logo strong {
+  display: block;
+  font-size: clamp(18px, 2.5vw, 26px);
+  color: #171a1d;
+  line-height: 1.2;
+}
+
+#atendimento-imediato .menu {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 8px 24px;
+  padding: 4px 0;
+}
+
+#atendimento-imediato .menu a {
+  font-size: 13px;
+  font-weight: 800;
+  color: #344054;
+  white-space: nowrap;
+  transition: color .2s;
+}
+
+#atendimento-imediato .menu a:hover {
+  color: var(--azul);
+}
+
+#atendimento-imediato .botao {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 14px 20px;
+  background: var(--azul);
+  color: #fff !important;
+  font-weight: bold;
+  font-size: 14px;
+  border-radius: 4px;
+  text-align: center;
+  transition: background .2s;
+}
+
+#atendimento-imediato .botao:hover {
+  background: #344fa9;
+}
+
+#atendimento-imediato .botao-claro {
+  background: #fff;
+  color: var(--azul) !important;
+}
+
+#atendimento-imediato .botao-topo {
+  flex-shrink: 0;
+}
+
+#atendimento-imediato .hero {
+  background: linear-gradient(
+    120deg, #071630, #14295b 65%, #273b88
+  );
+  color: #fff;
+  padding: 85px 0;
+}
+
+#atendimento-imediato .hero-grid {
+  display: grid;
+  grid-template-columns: 1.1fr .9fr;
+  align-items: center;
+  gap: 55px;
+}
+
+#atendimento-imediato .etiqueta {
+  color: #b8c1ff;
+  font-size: 12px;
+  font-weight: 900;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  margin-bottom: 18px;
+}
+
+#atendimento-imediato h1 {
+  font-size: clamp(38px, 5vw, 66px);
+  line-height: 1.08;
+  letter-spacing: -1.5px;
+  margin: 0 0 22px;
+  color: #fff;
+}
+
+#atendimento-imediato h1 span {
+  color: #aab6ff;
+}
+
+#atendimento-imediato .hero p {
+  color: #d7ddeb;
+  font-size: 17px;
+  margin-bottom: 25px;
+}
+
+#atendimento-imediato .acoes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+#atendimento-imediato .painel {
+  background: #fff;
+  color: var(--texto);
+  padding: 32px;
+  box-shadow: 0 25px 65px rgba(0,0,0,.2);
+}
+
+#atendimento-imediato .painel h2 {
+  font-size: 30px;
+  line-height: 1.15;
+  margin: 0 0 12px;
+}
+
+#atendimento-imediato .painel p {
+  color: var(--cinza);
+  font-size: 14px;
+  margin-bottom: 15px;
+}
+
+#atendimento-imediato .atalho {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 15px 0;
+  border-top: 1px solid var(--linha);
+  font-size: 14px;
+  font-weight: bold;
+}
+
+#atendimento-imediato .atalho span {
+  color: var(--azul);
+}
+
+#atendimento-imediato .secao {
+  padding: 85px 0;
+}
+
+#atendimento-imediato .titulo-secao {
+  display: grid;
+  grid-template-columns: 1fr .8fr;
+  gap: 35px;
+  align-items: end;
+  margin-bottom: 38px;
+}
+
+#atendimento-imediato .titulo-secao h2 {
+  font-size: clamp(32px, 4vw, 48px);
+  line-height: 1.1;
+  margin: 0;
+}
+
+#atendimento-imediato .titulo-secao h2 span {
+  color: var(--azul);
+}
+
+#atendimento-imediato .titulo-secao p {
+  color: var(--cinza);
+}
+
+#atendimento-imediato .servicos {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0,1fr));
+  gap: 17px;
+}
+
+#atendimento-imediato .servico {
+  background: #fff;
+  border: 1px solid var(--linha);
+  padding: 25px;
+  display: flex;
+  flex-direction: column;
+  min-height: 370px;
+}
+
+#atendimento-imediato .numero {
+  font-size: 11px;
+  letter-spacing: 2px;
+  color: #929bad;
+  font-weight: bold;
+}
+
+#atendimento-imediato .icone {
+  width: 54px;
+  height: 54px;
+  background: #eef1ff;
+  color: var(--azul);
+  display: grid;
+  place-items: center;
+  font-size: 25px;
+  font-weight: bold;
+  margin: 22px 0;
+}
+
+#atendimento-imediato .servico h3 {
+  font-size: 21px;
+  line-height: 1.2;
+  margin: 0 0 12px;
+}
+
+#atendimento-imediato .servico p {
+  color: var(--cinza);
+  font-size: 14px;
+  margin-bottom: 24px;
+}
+
+#atendimento-imediato .servico .botao {
+  width: 100%;
+  margin-top: auto;
+}
+
+#atendimento-imediato .funcionamento {
+  background: #fff;
+}
+
+#atendimento-imediato .etapas {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 26px;
+}
+
+#atendimento-imediato .etapa {
+  border-top: 3px solid var(--azul);
+  padding: 22px 5px;
+}
+
+#atendimento-imediato .etapa b {
+  color: var(--azul);
+  font-size: 12px;
+  letter-spacing: 1px;
+}
+
+#atendimento-imediato .etapa h3 {
+  font-size: 22px;
+  margin: 10px 0;
+}
+
+#atendimento-imediato .etapa p {
+  font-size: 14px;
+  color: var(--cinza);
+}
+
+#atendimento-imediato .chamada {
+  background: #e9eefb;
+  padding: 65px 0;
+}
+
+#atendimento-imediato .chamada-grid {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 30px;
+  align-items: center;
+}
+
+#atendimento-imediato .chamada h2 {
+  font-size: clamp(28px,4vw,42px);
+  line-height: 1.15;
+  margin: 0 0 12px;
+}
+
+#atendimento-imediato .chamada p {
+  color: #526078;
+}
+
+#atendimento-imediato .rodape {
+  background: #0b0d0f;
+  color: #fff;
+  padding: 48px 0 35px;
+}
+
+#atendimento-imediato .rodape-grid {
+  display: grid;
+  grid-template-columns: 1.1fr .9fr;
+  gap: 45px;
+}
+
+#atendimento-imediato .rodape h3 {
+  font-size: 20px;
+  margin: 0 0 16px;
+}
+
+#atendimento-imediato .rodape p {
+  color: #b7bdc2;
+  font-size: 13px;
+  margin: 9px 0;
+  overflow-wrap: anywhere;
+}
+
+#atendimento-imediato .rodape strong {
+  color: #fff;
+}
+
+#atendimento-imediato .rodape a {
+  color: #cbd5ff;
+  text-decoration: underline;
+}
+
+#atendimento-imediato .legal {
+  border-top: 1px solid #303438;
+  margin-top: 32px;
+  padding-top: 20px;
+  font-size: 12px;
+  color: #a5adb6;
+}
+
+#atendimento-imediato [id] {
+  scroll-margin-top: 160px;
+}
+
+@media(max-width:1000px) {
+  #atendimento-imediato .hero-grid,
+  #atendimento-imediato .titulo-secao,
+  #atendimento-imediato .chamada-grid,
+  #atendimento-imediato .rodape-grid {
+    grid-template-columns: 1fr;
+  }
+
+  #atendimento-imediato .servicos {
+    grid-template-columns: repeat(2,minmax(0,1fr));
+  }
+}
+
+@media(max-width:650px) {
+  #atendimento-imediato .nav-superior {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  #atendimento-imediato .logo {
+    justify-content: center;
+  }
+
+  #atendimento-imediato .logo strong {
+    font-size: 19px;
+  }
+
+  #atendimento-imediato .botao-topo {
+    width: 100%;
+    padding: 10px 12px;
+  }
+
+  #atendimento-imediato .menu {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 7px;
+  }
+
+  #atendimento-imediato .menu a {
+    border: 1px solid var(--linha);
+    padding: 9px 5px;
+    text-align: center;
+    font-size: 11px;
+    white-space: normal;
+    line-height: 1.3;
+  }
+
+  #atendimento-imediato .servicos,
+  #atendimento-imediato .etapas {
+    grid-template-columns: 1fr;
+  }
+
+  #atendimento-imediato .hero {
+    padding: 55px 0;
+  }
+
+  #atendimento-imediato .secao {
+    padding: 55px 0;
+  }
+
+  #atendimento-imediato .acoes .botao {
+    width: 100%;
+  }
+
+  #atendimento-imediato .painel {
+    padding: 24px;
+  }
+
+  #atendimento-imediato [id] {
+    scroll-margin-top: 235px;
+  }
+}
+</style>
+
+<div id="atendimento-imediato">
+
+<header class="header">
+  <div class="container navbar">
+
+    <div class="nav-superior">
+
+      <a class="logo" href="#inicio">
+        <span class="logo-icon">AI</span>
+        <span>
+          <small>ATENDIMENTO DIGITAL</small>
+          <strong>Atendimento Imediato</strong>
+        </span>
+      </a>
+
+      <a class="botao botao-topo"
+         href="https://wa.me/5511953798150?text=Ol%C3%A1%21%20Gostaria%20de%20atendimento%"
+         target="_blank"
+         rel="noopener noreferrer">
+        Atendimento Stellantis →
+      </a>
+
+    </div>
+
+    <nav class="menu">
+      <a href="#quitacao-stellantis">
+        Quitação Stellantis
+      </a>
+
+      <a href="#boleto-stellantis">
+        Boleto Stellantis
+      </a>
+
+      <a href="#atraso-stellantis">
+        Atrasos Stellantis
+      </a>
+
+      <a href="#antecipacao-stellantis">
+        Antecipação Stellantis
+      </a>
+    </nav>
+
+  </div>
+</header>
+
+<section class="hero" id="inicio">
+  <div class="container hero-grid">
+
+    <div>
+      <div class="etiqueta">
+        Atendimento para solicitações Stellantis
+      </div>
+
+      <h1>
+        ATENDIMENTO
+        <span>IMEDIATO</span>
+      </h1>
+
+      <p>
+        Atendimento e orientação sobre
+        contratos de financiamento Stellantis.
+        Escolha entre Quitação Stellantis,
+        2ª Via de Boleto Stellantis,
+        Parcelas em Atraso Stellantis
+        e Antecipação de Parcelas Stellantis.
+      </p>
+
+      <div class="acoes">
+
+        <a class="botao botao-claro"
+           href="https://wa.me/5511953798150?text=Ol%C3%A1%21%20Preciso%20de%20atendimento%20."
+           target="_blank"
+           rel="noopener noreferrer">
+          Iniciar Atendimento Stellantis →
+        </a>
+
+        <a class="botao" href="#servicos">
+          Ver Serviços Stellantis ↓
+        </a>
+
+      </div>
+    </div>
+
+    <aside class="painel">
+      <h2>Serviços Stellantis</h2>
+
+      <p>
+        Selecione a opção relacionada
+        ao seu financiamento.
+      </p>
+
+      <a class="atalho"
+         href="https://wa.me/5511953798150?text=Ol%C3%A1%21%20Gostaria%20de%20orienta%C3%A7%C3%A3o%20."
+         target="_blank"
+         rel="noopener noreferrer">
+        Quitação Stellantis <span>→</span>
+      </a>
+
+      <a class="atalho"
+         href="https://wa.me/5511953798150?text=Ol%C3%A1%21%20Gostaria%20de%20orienta%C3%A7%C3%A3o%20."
+         target="_blank"
+         rel="noopener noreferrer">
+        2ª Via de Boleto Stellantis <span>→</span>
+      </a>
+
+      <a class="atalho"
+         href="https://wa.me/5511953798150?text=Ol%C3%A1%21%20Gostaria%20de%20orienta%C3%A7%C3%A3o%20."
+         target="_blank"
+         rel="noopener noreferrer">
+        Parcelas em Atraso Stellantis <span>→</span>
+      </a>
+
+      <a class="atalho"
+         href="https://wa.me/5511953798150?text=Ol%C3%A1%21%20Gostaria%20de%20orienta%C3%A7%C3%A3o%20."
+         target="_blank"
+         rel="noopener noreferrer">
+        Antecipação de Parcelas Stellantis <span>→</span>
+      </a>
+
+    </aside>
+  </div>
+</section>
+
+<section class="secao" id="servicos">
+  <div class="container">
+
+    <div class="titulo-secao">
+      <div>
+        <div class="etiqueta">
+          Serviços de atendimento Stellantis
+        </div>
+
+        <h2>
+          Escolha seu
+          <span>Serviço Stellantis.</span>
+        </h2>
+      </div>
+
+      <p>
+        Consulte as opções de orientação
+        relacionadas a contratos
+        de financiamento Stellantis.
+      </p>
+    </div>
+
+    <div class="servicos">
+
+      <article class="servico" id="quitacao-stellantis">
+        <div class="numero">SERVIÇO STELLANTIS 01</div>
+        <div class="icone">✓</div>
+
+        <h3>Quitação Stellantis</h3>
+
+        <p>
+          Orientação sobre consulta de saldo
+          e procedimentos para quitação
+          antecipada do contrato de
+          financiamento Stellantis.
+        </p>
+
+        <a class="botao"
+           href="https://wa.me/5511953798150?text=Ol%C3%A1%21%20Quero%20orienta%C3%A7%C3%A3o%20."
+           target="_blank"
+           rel="noopener noreferrer">
+          Consultar Quitação Stellantis →
+        </a>
+      </article>
+
+      <article class="servico" id="boleto-stellantis">
+        <div class="numero">SERVIÇO STELLANTIS 02</div>
+        <div class="icone">▤</div>
+
+        <h3>2ª Via de Boleto Stellantis</h3>
+
+        <p>
+          Orientação para solicitar
+          segunda via de boleto Stellantis
+          e consultar procedimentos
+          relacionados às parcelas.
+        </p>
+
+        <a class="botao"
+           href="https://wa.me/5511953798150?text=Ol%C3%A1%21%20Quero%20orienta%C3%A7%C3%A3o%20."
+           target="_blank"
+           rel="noopener noreferrer">
+          Solicitar Boleto Stellantis →
+        </a>
+      </article>
+
+      <article class="servico" id="atraso-stellantis">
+        <div class="numero">SERVIÇO STELLANTIS 03</div>
+        <div class="icone">!</div>
+
+        <h3>Parcelas em Atraso Stellantis</h3>
+
+        <p>
+          Orientação sobre consulta
+          de parcelas vencidas e
+          procedimentos disponíveis
+          para regularização Stellantis.
+        </p>
+
+        <a class="botao"
+           href="https://wa.me/5511953798150?text=Ol%C3%A1%21%20Quero%20orienta%C3%A7%C3%A3o%20."
+           target="_blank"
+           rel="noopener noreferrer">
+          Consultar Atrasos Stellantis →
+        </a>
+      </article>
+
+      <article class="servico" id="antecipacao-stellantis">
+        <div class="numero">SERVIÇO STELLANTIS 04</div>
+        <div class="icone">↗</div>
+
+        <h3>Antecipação de Parcelas Stellantis</h3>
+
+        <p>
+          Orientação sobre antecipação
+          de parcelas Stellantis,
+          consulta de condições e
+          possíveis descontos.
+        </p>
+
+        <a class="botao"
+           href="https://wa.me/5511953798150?text=Ol%C3%A1%21%20Quero%20orienta%C3%A7%C3%A3o%20."
+           target="_blank"
+           rel="noopener noreferrer">
+          Consultar Antecipação Stellantis →
+        </a>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<section class="secao funcionamento" id="como-funciona">
+  <div class="container">
+
+    <div class="titulo-secao">
+      <div>
+        <div class="etiqueta">
+          Atendimento de solicitações Stellantis
+        </div>
+
+        <h2>
+          Como solicitar seu
+          <span>Atendimento Stellantis.</span>
+        </h2>
+      </div>
+
+      <p>
+        Selecione o serviço Stellantis
+        correspondente à sua necessidade
+        e inicie o contato.
+      </p>
+    </div>
+
+    <div class="etapas">
+
+      <div class="etapa">
+        <b>ETAPA 01</b>
+        <h3>Escolha o Serviço Stellantis</h3>
+        <p>
+          Selecione quitação, boleto,
+          parcelas em atraso ou antecipação.
+        </p>
+      </div>
+
+      <div class="etapa">
+        <b>ETAPA 02</b>
+        <h3>Inicie o Atendimento Stellantis</h3>
+        <p>
+          Clique no botão do serviço
+          para abrir uma conversa
+          no WhatsApp do portal.
+        </p>
+      </div>
+
+      <div class="etapa">
+        <b>ETAPA 03</b>
+        <h3>Receba Orientações Stellantis</h3>
+        <p>
+          Receba orientações sobre
+          os procedimentos relacionados
+          à sua solicitação.
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section class="chamada">
+  <div class="container chamada-grid">
+
+    <div>
+      <h2>
+        Precisa de atendimento sobre
+        seu Financiamento Stellantis?
+      </h2>
+
+      <p>
+        Escolha o serviço desejado e
+        entre em contato pelo WhatsApp.
+      </p>
+    </div>
+
+    <a class="botao"
+       href="https://wa.me/5511953798150?text=Ol%C3%A1%21%20Gostaria%20de%20orienta%C3%A7%C3%A3o%20."
+       target="_blank"
+       rel="noopener noreferrer">
+      Falar sobre Financiamento Stellantis →
+    </a>
+
+  </div>
+</section>
+
+<footer class="rodape" id="institucional">
+  <div class="container">
+
+    <div class="rodape-grid">
+
+      <div>
+        <h3>
+          TAKE DELIVERY DISTRIBUIDORA,
+          COMERCIO E ASSOCIADOS LTDA
+        </h3>
+
+        <p>
+          <strong>CNPJ:</strong>
+          41.349.241/0001-28
+        </p>
+
+        <p>
+          <strong>Endereço:</strong>
+          AV GEN AFONSECA, 556,
+          GALPAO MANEJO,
+          RESENDE - RJ,
+          CEP 27520-173,
+          Brasil.
+        </p>
+
+        <p>
+          <strong>WhatsApp:</strong>
+          <a href="https://wa.me/5511953798150"
+             target="_blank"
+             rel="noopener noreferrer">
+            +55 11 95379-8150
+          </a>
+        </p>
+
+        <p>
+          <strong>Nome do portal:</strong>
+          Atendimento Imediato
+        </p>
+      </div>
+
+      <div>
+        <h3>
+          Atendimento sobre Serviços Stellantis
+        </h3>
+
+        <p>
+          A <strong>TAKE DELIVERY DISTRIBUIDORA,
+          COMERCIO E ASSOCIADOS LTDA</strong>
+          administra o portal Atendimento Imediato
+          e é responsável pelos serviços
+          de atendimento e orientação
+          oferecidos neste site.
+        </p>
+
+        <p>
+          <strong>Serviços disponíveis:</strong>
+          Quitação Stellantis,
+          2ª Via de Boleto Stellantis,
+          Parcelas em Atraso Stellantis
+          e Antecipação de Parcelas Stellantis.
+        </p>
+
+        <p>
+          <strong>Instituição financeira relacionada:</strong>
+          STELLANTIS FINANCIAMENTOS SOCIEDADE
+          DE CRÉDITO, FINANCIAMENTO
+          E INVESTIMENTO S.A.
+        </p>
+
+        <p>
+          Atendimento Imediato é um portal
+          administrado pela TAKE DELIVERY,
+          distinto dos canais oficiais
+          da instituição financeira.
+        </p>
+      </div>
+
+    </div>
+
+    <div class="legal">
+      <strong>
+        INFORMAÇÕES SOBRE O ATENDIMENTO
+      </strong>
+
+      <p>
+        O Atendimento Imediato é administrado
+        pela TAKE DELIVERY DISTRIBUIDORA,
+        COMERCIO E ASSOCIADOS LTDA,
+        CNPJ 41.349.241/0001-28.
+      </p>
+
+      <p>
+        Os serviços disponibilizados incluem
+        atendimento inicial e orientação
+        sobre solicitações relacionadas
+        a financiamentos Stellantis.
+      </p>
+
+      <p>
+        © 2026 Atendimento Imediato.
+        Todos os direitos reservados.
+      </p>
+    </div>
+
+  </div>
+</footer>
+
+</div>
